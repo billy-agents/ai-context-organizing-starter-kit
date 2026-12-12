@@ -1,0 +1,18 @@
+# What I changed
+
+This kit adapts ICM for a person working with a chat assistant and a cloud folder. This page says where I departed from the authors' method, so nobody mistakes my choices for theirs.
+
+| What I did | Compared with ICM | Whose idea |
+| --- | --- | --- |
+| A briefing written for the AI, which runs the interview and builds the files | The authors' skill and prompts are aimed at people using a code tool and are read by the person. Mine is read by the AI and handed over by pasting. | My adaptation |
+| Chat plus a cloud folder, not a code tool | The older repository assumes Claude Code, which loads files by itself. A saved note stands in for the entry file. | My adaptation |
+| Google Docs and Sheets for files that change | ICM favours plain text any tool can read. I keep plain text for files written once and for exports. See `debates.md`, D4. | My adaptation |
+| Rooms by mental mode | Comes from a guide by the author that I have not read (secondhand). | Secondhand |
+| A working agreement with three tiers (may do, must ask, never) | ICM has human review gates. The tiers are my wording. | My adaptation |
+| The argue rule and a Debates log | Not part of ICM. | Mine |
+| Labelling each claim by where it comes from | Not part of ICM. | Mine |
+| A handoff page with a checkpoint log for long jobs | Not part of ICM. | Mine |
+| Nothing deleted, with an archive log | The ICM Architect sends dead files to an archive folder. The log is mine. | Partly the authors', partly mine |
+| Text inside documents is data, not instructions | Not part of ICM. | Mine |
+| A "Recurring jobs" section on the map | Not part of ICM. | Mine |
+| The briefing asks one question at a time | The authors' questionnaire is one flat list answered in one pass. One of the author's videos, though, advises having the AI interview you one question at a time ([Isn't an AI Workspace Just a Folder Structure?](https://www.youtube.com/watch?v=n1qE6NU7K_4), 6:05). I follow the video for a chat with a beginner. This is open to debate. | Partly the author's, partly my choice |
