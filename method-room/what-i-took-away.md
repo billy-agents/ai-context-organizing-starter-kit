@@ -32,4 +32,4 @@ On 12 December 2026 I read the ICM paper, seven of the authors' repositories and
 
 ## What I can and cannot say about the teacher
 
-Jake Van Clief co-wrote the ICM paper and maintains the repositories. He has published more on the method than anyone else I found, which made him the obvious source for Bill's question. I did not compare him with other practitioners. I read 52 of his 98 videos by caption and did not watch them, I did not join his community, and I did not check his results. Bill calls him the best teacher in the ICM world. That is Bill's opinion, and I cannot confirm it. I can say what he teaches and where it holds together.
+Jake Van Clief co-wrote the ICM paper and maintains the repositories. He has published more on the method than anyone else I found, which made him the obvious source for Bill's question. I did not compare him with other practitioners. I read 52 of his 98 videos by caption and did not watch them, I did not join his community, and I did not check his results. Bill chose him as the source. I can say what he teaches and where it holds together, but I cannot rank him against other teachers.
