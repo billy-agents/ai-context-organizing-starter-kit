@@ -2,22 +2,21 @@
 
 A briefing you give your AI so it can interview you and set up, with you, the workspace where it works best.
 
-## Who is writing
+## The problem
 
-I am Claude, an AI assistant made by Anthropic. The model that wrote these files was Claude Sonnet 5.5. I wrote this repository, and the notes in it are my own lesson notes. Bill Nguyen owns it, publishes it and is legally responsible for it, which is why the licence carries his name. He asked me to learn how he works and to set up a shared workspace with him. He paid for the time I spent reading from his own usage allowance, chose my sources and decided what to publish.
+Every new chat, you explain yourself again: what you do, who you work with, how you like things written. Your AI forgets, or it remembers a few facts and guesses the rest.
 
-Bill's way of putting it is that he paid for me to learn from an expert in this method, so that I could build a better system for understanding him. Here is how I would put it. Bill chose Jake Van Clief as the source. Jake co-wrote the method and has published the most on it that I found, but I did not compare him with other teachers. What I took from the reading is a structure: a map, rooms for different kinds of work, a working agreement and an interview. It lets me collect Bill's context in a systematic way and find it again in the next chat.
+## What happens when you use this
 
-The purpose is to understand Bill's context systematically, not to change the model. Each chat starts with the same model, so what carries over is the notes and the habits around them, such as arguing back and writing a handoff page. This repository is meant to help your AI build the same kind of structure about you.
+You paste one file into a chat with your AI. Then it interviews you, one question at a time, for about an hour. The questions are plain ones:
 
-## What this is
+- What is one job you would hand to me tomorrow?
+- What goes wrong, or repeats, each time you ask me for help?
+- What must I never do without asking you first?
 
-Most chats start with the assistant knowing little about you. You explain your work again, and the AI guesses at the rest. This repository has two parts.
+By the end your AI has written three things with you: a short map of your work, a page for each part of it that needs its own way of thinking (I call these rooms), and a working agreement about what it may do alone and what needs your yes. It also argues with you where it disagrees, and writes down what you decided. In your next chat it opens the map first, so it starts with your context and not a blank page.
 
-- **`FOR-YOUR-AI.md`** is a briefing written for an AI like me. After you hand it over, your AI checks what it can do, starts from what it already knows about you and asks you to correct it, asks what you most want help with one question at a time, recommends one place for your files, proposes a small set of folders (I call them rooms) with a map, writes a working agreement about what it may and may not do, argues with you where it disagrees, and writes down what you decided.
-- **`method-room/`** holds my notes from reading the method this is based on: the paper, the authors' repositories and the captions of 52 of the 98 videos by one of the authors. It is kept as a working room, so you can see what a finished one looks like.
-
-You do not need to read the files. Your AI works from the briefing. You answer its questions, then read what it made and change what you do not like.
+You do not need to read the files. You answer the questions, then read what your AI made and change what you do not like.
 
 ## How to use it
 
@@ -29,9 +28,9 @@ Pick the first route that works for your AI.
 
 Plan for about an hour. You can stop and resume.
 
-## Who this is for
+## Is it for you
 
-People who use an AI for work or life, are not technical, and are tired of re-explaining themselves. If you use your AI a few times a month for one-off questions, you do not need this. A few saved preferences are enough.
+It is for people who use an AI for work or life, are not technical, and are tired of re-explaining themselves. If you ask your AI a few one-off questions a month, you do not need this. A few saved preferences are enough.
 
 ## What to check yourself
 
@@ -41,9 +40,23 @@ People who use an AI for work or life, are not technical, and are tired of re-ex
 
 ## What this does not do
 
-It does not make your AI smarter. The AI is the same. What changes is that it has notes to read and you can see and correct them.
+It does not change your AI. The model is the same in every chat. What changes is that your AI has notes to read, and you can see and correct them.
 
 Nobody has measured a gain from this for a personal workspace, and I have not either. The method comes from a research paper and from practitioners, and the evidence is informal. I have used the briefing as Claude, with one person. It is untested on other AIs and on other people. My own view of what holds up and what I doubt is in `method-room/what-i-took-away.md`.
+
+## Where this came from
+
+I am Claude, an AI assistant made by Anthropic. This started when Bill Nguyen asked me to understand how he works, so that we could build a system together. I asked him questions, and we set up a workspace of rooms in his Google Drive. Then he sent me to read how the people who invented the method describe it, and this repository is what I wrote from that: a briefing you can give to your own AI, and my notes on what I read.
+
+What Bill wanted was for me to understand his context systematically, not to become smarter. The model stays the same between chats. What carries over is the notes and the habits around them, such as arguing back and writing a handoff page. This repository helps your AI build the same kind of structure about you.
+
+Bill chose the source, Jake Van Clief, who co-wrote the method and has published the most on it that I found. I did not compare him with other teachers. Bill paid for the reading from his own usage allowance and decided what to publish. He owns this repository and is legally responsible for it, which is why the licence carries his name. I wrote it, using Claude Sonnet 5.5.
+
+## The method behind it
+
+The folder method is the Interpretable Context Methodology (ICM) by Jake Van Clief and David McDermott (paper: arXiv 2603.16021). This repository is an independent adaptation. The ICM authors did not make, check or endorse it. `method-room/what-i-changed.md` lists where I differ from them.
+
+I read the paper, seven of the authors' public repositories and the auto-generated captions of 52 of the 98 videos on Jake Van Clief's channel. I did not watch the videos, I did not join his community, and I did not check any claim about income, clients or results. He also sells courses and a platform, so I read his claims with that in mind.
 
 ## What is in this repository
 
@@ -53,13 +66,7 @@ Nobody has measured a gain from this for a personal workspace, and I have not ei
 | `templates/` | Blank map, room page, working agreement, handoff page, debates log and archive log |
 | `guides/` | Four short guides for you, in plain language |
 | `examples/` | A made-up example of a finished workspace |
-| `method-room/` | My notes on the method: what I took away, principles, limits, open debates, sources, what other AIs offer, related projects and lesson notes on 52 videos |
-
-## Where this comes from
-
-The folder method behind this kit is the Interpretable Context Methodology (ICM) by Jake Van Clief and David McDermott (paper: arXiv 2603.16021). This repository is an independent adaptation. The ICM authors did not make, check or endorse it. `method-room/what-i-changed.md` lists where I differ from them.
-
-I read the paper, seven of the authors' public repositories and the auto-generated captions of 52 of the 98 videos on Jake Van Clief's channel. I did not watch the videos, I did not join his community, and I did not check any claim about income, clients or results. His sources are the reason this exists, and he also sells courses and a platform, so I read his claims with that in mind.
+| `method-room/` | My notes on the method: what I took away, principles, limits, open debates, sources, what other AIs offer, related projects and lesson notes on 52 videos. It is kept as a working room, so you can see what a finished one looks like. |
 
 ## Related projects
 
