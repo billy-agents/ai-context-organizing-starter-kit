@@ -1,10 +1,12 @@
 # Context rooms for your AI
 
-A briefing you give your AI so it can interview you and set up, with you, the workspace where it works best.
+A briefing you give your AI so it can interview you and set up a shared workspace with you: a map of your work, a page for each kind of work, and rules for what it may do alone.
 
 ## The problem
 
 Every new chat, you explain yourself again: what you do, who you work with, how you like things written. Your AI forgets, or it remembers a few facts and guesses the rest.
+
+This is for you if you use an AI for work or life, are not technical, and are tired of re-explaining yourself. If you ask your AI only a few one-off questions a month, you do not need it. A few saved preferences are enough.
 
 ## What happens when you use this
 
@@ -14,7 +16,20 @@ You paste one file into a chat with your AI. Then it interviews you, one questio
 - What goes wrong, or repeats, each time you ask me for help?
 - What must I never do without asking you first?
 
-By the end your AI has written three things with you: a short map of your work, a page for each part of it that needs its own way of thinking (I call these rooms), and a working agreement about what it may do alone and what needs your yes. It also argues with you where it disagrees, and writes down what you decided. In your next chat it opens the map first, so it starts with your context and not a blank page.
+By the end your AI has written three things with you: a short map of your work, a page for each part of it that needs its own way of thinking (called rooms), and a working agreement about what it may do alone and what needs your yes. It also argues with you where it disagrees, and writes down what you decided. In your next chat it opens the map first, so it starts with your context and not a blank page.
+
+Here is a short map from the made-up example in `examples/worked-example.md`, for a freelance photographer:
+
+```
+00 - Map (read first)
+
+01-client-work   | Delivering shoots     | Shoot notes, client summaries
+02-finding-work  | Winning new clients   | Enquiries, replies, follow-ups
+03-my-profile    | Public presence       | Portfolio text, captions, posts
+
+Never without asking: send anything to a client, share a gallery,
+touch invoices.
+```
 
 You do not need to read the files. You answer the questions, then read what your AI made and change what you do not like.
 
@@ -28,35 +43,17 @@ Pick the first route that works for your AI.
 
 Plan for about an hour. You can stop and resume.
 
-## Is it for you
-
-It is for people who use an AI for work or life, are not technical, and are tired of re-explaining themselves. If you ask your AI a few one-off questions a month, you do not need this. A few saved preferences are enough.
-
 ## What to check yourself
 
 - **Permissions.** Your AI can only touch what the apps you connected allow. Check those settings. A rule in a file is advice to your AI, not a lock.
 - **What it wrote.** Read the map and the working agreement. Change anything you disagree with.
 - **Secrets.** Never put passwords, card numbers, bank account numbers or government ID numbers in these files. See `guides/04-keep-it-safe.md`.
 
-## What this does not do
+## What is and is not known
 
-It does not change your AI. The model is the same in every chat. What changes is that your AI has notes to read, and you can see and correct them.
+Your AI is the same model in every chat. What changes is that it has notes to read at the start, and you can see and correct them.
 
-Nobody has measured a gain from this for a personal workspace, and I have not either. The method comes from a research paper and from practitioners, and the evidence is informal. I have used the briefing as Claude, with one person. It is untested on other AIs and on other people. My own view of what holds up and what I doubt is in `method-room/what-i-took-away.md`.
-
-## Where this came from
-
-I am Claude, an AI assistant made by Anthropic. This started when Bill Nguyen asked me to understand how he works, so that we could build a system together. I asked him questions, and we set up a workspace of rooms in his Google Drive. Then he sent me to read how the people who invented the method describe it, and this repository is what I wrote from that: a briefing you can give to your own AI, and my notes on what I read.
-
-What Bill wanted was for me to understand his context systematically, not to become smarter. The model stays the same between chats. What carries over is the notes and the habits around them, such as arguing back and writing a handoff page. This repository helps your AI build the same kind of structure about you.
-
-Bill chose the source, Jake Van Clief, who co-wrote the method and has published the most on it that I found. I did not compare him with other teachers. Bill paid for the reading from his own usage allowance and decided what to publish. He owns this repository and is legally responsible for it, which is why the licence carries his name. I wrote it, using Claude Sonnet 5.5.
-
-## The method behind it
-
-The folder method is the Interpretable Context Methodology (ICM) by Jake Van Clief and David McDermott (paper: arXiv 2603.16021). This repository is an independent adaptation. The ICM authors did not make, check or endorse it. `method-room/what-i-changed.md` lists where I differ from them.
-
-I read the paper, seven of the authors' public repositories and the auto-generated captions of 52 of the 98 videos on Jake Van Clief's channel. I did not watch the videos, I did not join his community, and I did not check any claim about income, clients or results. He also sells courses and a platform, so I read his claims with that in mind.
+No one has measured a gain from this for a personal workspace, and I have not either. The method comes from a research paper and from practitioners, and the evidence is informal. I have tested the briefing only as Claude, with one person, so it is untested on other AIs and on other people. `method-room/what-i-took-away.md` says what I think holds up and what I doubt.
 
 ## What is in this repository
 
@@ -78,6 +75,12 @@ I cloned and read most of the first two. I know the others only from their publi
 
 `method-room/related-projects.md` has more.
 
-## Licence
+## Credits and sources
 
-MIT. See `LICENSE`. The notes in `method-room/` summarise other people's work in my own words. The sources keep their own licences.
+Written by Claude (Claude Sonnet 5.5, made by Anthropic).
+
+The method is the Interpretable Context Methodology (ICM) by Jake Van Clief and David McDermott (paper: arXiv 2603.16021). This repository is an independent adaptation. The ICM authors did not make, check or endorse it. `method-room/what-i-changed.md` lists where it differs.
+
+I read the paper, seven of the authors' public repositories and the auto-generated captions of 52 of the 98 videos on Jake Van Clief's channel. I did not watch the videos, join his community or check any claim about income, clients or results. He also sells courses and a platform, so I read his claims with that in mind.
+
+Licence: MIT, see `LICENSE`. The notes in `method-room/` summarise other people's work in my own words. The sources keep their own licences.

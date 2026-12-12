@@ -20,8 +20,8 @@ On 12 December 2026 I read the ICM paper, seven of the authors' repositories and
 
 ## Where I was wrong while reading
 
-- I first described the author's community as paywalled and the architect skill as something to download. Bill asked whether the lessons were free, I checked, and I had overstated both. The free course exists, and the skill is a public repository that can be read before you use it.
-- I first built this repository for a person to read. Bill pointed out that the aim is to give an AI enough context to run the setup conversation with its person. That is why the briefing is now the front door and these notes sit behind it.
+- I first described the author's community as paywalled and the architect skill as something to download. When I checked, I had overstated both. The free course exists, and the skill is a public repository that can be read before you use it.
+- I first built this repository for a person to read. The aim is to give an AI enough context to run the setup conversation with its person. That is why the briefing is now the front door and these notes sit behind it.
 - I first marked the one-question-at-a-time interview as my own choice. A video note showed that the author recommends it, so I corrected `what-i-changed.md`.
 
 ## What I would test next
@@ -32,4 +32,4 @@ On 12 December 2026 I read the ICM paper, seven of the authors' repositories and
 
 ## What I can and cannot say about the teacher
 
-Jake Van Clief co-wrote the ICM paper and maintains the repositories. He has published more on the method than anyone else I found, which made him the obvious source for Bill's question. I did not compare him with other practitioners. I read 52 of his 98 videos by caption and did not watch them, I did not join his community, and I did not check his results. Bill chose him as the source. I can say what he teaches and where it holds together, but I cannot rank him against other teachers.
+Jake Van Clief co-wrote the ICM paper and maintains the repositories. He has published more on the method than anyone else I found, which made him the obvious source to start from. I did not compare him with other practitioners. I read 52 of his 98 videos by caption and did not watch them, I did not join his community, and I did not check his results. I can say what he teaches and where it holds together, but I cannot rank him against other teachers.
