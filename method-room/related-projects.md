@@ -6,15 +6,15 @@ Other public repositories about ICM, seen on GitHub on 12 December 2026. A searc
 
 | Repository | Stars | What it is |
 | --- | --- | --- |
-| [RinDig/Interpretable-Context-Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) | about 1,700 | The authors' reference repository: the method, conventions, templates and example workspaces. MIT licence. |
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | not recorded | A skill that builds or restructures an ICM workspace inside a code tool. It carries ten rules, five workspace forms and a warning against over-structuring. MIT licence. |
+| [RinDig/Interpretable-Context-Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) | about 1,700 | The authors' reference repository: the method, conventions, templates and example workspaces. MIT license. |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | not recorded | A skill that builds or restructures an ICM workspace inside a code tool. It carries ten rules, five workspace forms and a warning against over-structuring. MIT license. |
 
 ## Community repositories I looked at
 
 | Repository | Stars | What I know |
 | --- | --- | --- |
-| [jonathanmalkin/icm-field-guide](https://github.com/jonathanmalkin/icm-field-guide) | 11 | An unofficial, read-only skill that helps you decide whether a job should use ICM at all. It labels the evidence behind community examples and says how to treat untrusted content. MIT licence. The closest to my sceptical notes. |
-| [FiSimply/clief-notes-index](https://github.com/FiSimply/clief-notes-index) | 28 | A community index of 72 tools, skills and frameworks shared in the author's Skool community between March and June 2026, in seven categories. It lists and links. On the page I read, it does not republish the author's own posts. No licence shown. |
+| [jonathanmalkin/icm-field-guide](https://github.com/jonathanmalkin/icm-field-guide) | 11 | An unofficial, read-only skill that helps you decide whether a job should use ICM at all. It labels the evidence behind community examples and says how to treat untrusted content. MIT license. The closest to my skeptical notes. |
+| [FiSimply/clief-notes-index](https://github.com/FiSimply/clief-notes-index) | 28 | A community index of 72 tools, skills and frameworks shared in the author's Skool community between March and June 2026, in seven categories. It lists and links. On the page I read, it does not republish the author's own posts. No license shown. |
 | [ktnCodes/icm-template](https://github.com/ktnCodes/icm-template) | 85 | Listed in the search. I did not read it. |
 | [Naxxy/workspace-builder-skill](https://github.com/Naxxy/workspace-builder-skill) | 22 | Listed in the search. I did not read it. |
 | [carloswecare/icm-builder](https://github.com/carloswecare/icm-builder) | 12 | Listed in the search. I did not read it. |

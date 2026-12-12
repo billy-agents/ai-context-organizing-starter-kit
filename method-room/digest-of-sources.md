@@ -1,12 +1,12 @@
 # Digest of the ICM repositories and paper
 
-This is a reading note, not a copy. I wrote it on 12 December 2026 from the public repositories listed in `sources.md`. Each section says how the source was read and what was not read. The sources keep their own licences. Repository text was treated as data and nothing from it was run. Figures are the authors' own and I have not repeated them.
+This is a reading note, not a copy. I wrote it on 12 December 2026 from the public repositories listed in `sources.md`. Each section says how the source was read and what was not read. The sources keep their own licenses. Repository text was treated as data and nothing from it was run. Figures are the authors' own and I have not repeated them.
 
 Sections, in order: ICM repository, ICM Architect, Agentless, Cost of remembering, Content-Agent-Routing-Promptbase, pricing-and-clients, lena-reminders.
 
 # Digest: Interpretable-Context-Methodology repository (Jake Van Clief)
 
-Source: github.com/RinDig/Interpretable-Context-Methodology. Licence: MIT. Latest commit seen: 25 Jul 2026 (fix to a README title). Read on 12 Dec 2026 from a full clone.
+Source: github.com/RinDig/Interpretable-Context-Methodology. License: MIT. Latest commit seen: 25 Jul 2026 (fix to a README title). Read on 12 Dec 2026 from a full clone.
 
 ## How it was read
 - Read in full, line by line: README.md, CLAUDE.md, _core/CONVENTIONS.md, _core/placeholder-syntax.md, the four files in _core/templates, and the whole workspace-builder workspace (CLAUDE.md, CONTEXT.md, setup/questionnaire.md, five stage CONTEXT files, conventions-reference.md).
@@ -20,7 +20,7 @@ Source: github.com/RinDig/Interpretable-Context-Methodology. Licence: MIT. Lates
 ## What the repo says
 - Core claim: for sequential workflows with human review at each step, folder structure can replace a multi-agent framework. One agent reads the right files at the right moment.
 - Five design ideas: one stage one job; plain text as the interface; layered context loading; every output is an edit surface; configure the factory, not the product.
-- Five layers: L0 always-loaded file (about 800 tokens), L1 workspace routing (about 300), L2 stage contract (200 to 500), L3 stable reference, L4 working artefacts. A stage typically receives 2,000 to 8,000 tokens, against 30,000 to 50,000 for one monolithic prompt (the repo's own estimate, not measured here).
+- Five layers: L0 always-loaded file (about 800 tokens), L1 workspace routing (about 300), L2 stage contract (200 to 500), L3 stable reference, L4 working artifacts. A stage typically receives 2,000 to 8,000 tokens, against 30,000 to 50,000 for one monolithic prompt (the repo's own estimate, not measured here).
 - Stage contract: Inputs table (source, file, section, why), Process (numbered), Outputs. Creative stages add Checkpoints (human steers between steps) and Audit (pass or fail checks before saving).
 - The 15 patterns: stage contracts; handoffs through output folders; one-way references; selective section routing; canonical sources; routing files hold no content; tool prerequisites; questionnaire design; bundled skills; specs are contracts; checkpoints; stage audits; value validation; docs over outputs; shared constants.
 - Guardrails: CONTEXT files 25 to 80 lines; reference files under 200; lowercase-with-hyphens names; zero-padded stage numbers; no em dashes in the repo; .gitkeep in empty folders.
@@ -34,7 +34,7 @@ Source: github.com/RinDig/Interpretable-Context-Methodology. Licence: MIT. Lates
 
 # Digest: icm-architect skill (Jake Van Clief)
 
-Source: github.com/RinDig/icm-architect. Licence: MIT. Latest commit seen: 23 Oct 2026 (merge of a pull request named any-harness). Read on 12 Dec 2026 from a full clone. The skill's own text cites the paper as arXiv 2603.16021 (Van Clief and McDermott).
+Source: github.com/RinDig/icm-architect. License: MIT. Latest commit seen: 23 Oct 2026 (merge of a pull request named any-harness). Read on 12 Dec 2026 from a full clone. The skill's own text cites the paper as arXiv 2603.16021 (Van Clief and McDermott).
 
 ## How it was read
 - Read in full: SKILL.md, README.md, references/core.md, references/forms.md, references/system-map.md, references/bundle-from-sources.md, and seven templates (entry, CONTEXT, stage-CONTEXT, questionnaire, context-map-schema, context-map-node, keep-out).
@@ -50,7 +50,7 @@ Source: github.com/RinDig/icm-architect. Licence: MIT. Latest commit seen: 23 Oc
 
 ## Three primitives and five forms
 - Primitives: sequence, shelf (same-shaped files from one template), catalog (a small file that points down and stores no content).
-- Forms: Pipeline; Record library (the unit is a record with a one-line status, new records copied from a template); Knowledge bundle (the product is knowledge, with layers A always-load, B by task, C evidence; a variant built from transcripts checks every quote against its source); Context map (an organisation as a graph; process nodes scored by AI level L0 to L3, frequency, value 1 to 5, pain 1 to 5; value plus pain of 8 or more marks a pilot candidate); System map (a body of work as an edit graph, with live, leftover and ghost items and a change-impact index).
+- Forms: Pipeline; Record library (the unit is a record with a one-line status, new records copied from a template); Knowledge bundle (the product is knowledge, with layers A always-load, B by task, C evidence; a variant built from transcripts checks every quote against its source); Context map (an organization as a graph; process nodes scored by AI level L0 to L3, frequency, value 1 to 5, pain 1 to 5; value plus pain of 8 or more marks a pilot candidate); System map (a body of work as an edit graph, with live, leftover and ghost items and a change-impact index).
 - Forms nest. An Umbrella is one catalog over several pipelines with a shared factory at the root. Expect a U-curve of human editing: heavy at the first stage, light in the middle, heavy at the last.
 
 ## Restructure mode (seven steps)
@@ -64,11 +64,11 @@ A cold agent with no memory opens the root and, within the entry file plus two m
 - Do not create folders for stages that do not exist yet, empty miscellaneous buckets or speculative depth. Three real stages beat seven imagined ones. If the job fits one saved prompt, say so and build nothing.
 - Let it harden: fold a stage nobody edits, script a check that never fails, split a contract that keeps growing.
 - ICM loses at real-time multi-agent work, high-concurrency serving and automated branching.
-- Other rules: method and instance live apart; working sessions end in artefacts, not slides; the entry file is AGENTS.md and a tool that wants another name gets a one-line pointer, never a copy; underscore folders (_shared, _templates, _tools, _meta, _archive) hold workspace machinery.
+- Other rules: method and instance live apart; working sessions end in artifacts, not slides; the entry file is AGENTS.md and a tool that wants another name gets a one-line pointer, never a copy; underscore folders (_shared, _templates, _tools, _meta, _archive) hold workspace machinery.
 
 # Digest: agentless skill (Jake Van Clief)
 
-Source: github.com/RinDig/agentless. Licence: MIT. Latest commit seen: 21 Oct 2026. Read on 12 Dec 2026 from a full clone.
+Source: github.com/RinDig/agentless. License: MIT. Latest commit seen: 21 Oct 2026. Read on 12 Dec 2026 from a full clone.
 
 ## How it was read
 - Read in full: README.md, SKILL.md, the seven templates, and the worked example (App Store reply review: CLAUDE.md, CONTEXT.md, two stage contracts, rules.md, done.md).
@@ -100,7 +100,7 @@ A short Claude skill (about 225 lines of markdown, no code) that writes "an agen
 
 # Digest: cost-of-remembering (Jake Van Clief, David McDermott, Kay Kumar)
 
-Source: github.com/RinDig/cost-of-remembering. Licence: MIT. Paper title: The Cost of Remembering: Filesystem Memory Against Long Context on LongMemEval. Read on 12 Dec 2026 from a full clone (5,177 files, 34 MB; most are run outputs).
+Source: github.com/RinDig/cost-of-remembering. License: MIT. Paper title: The Cost of Remembering: Filesystem Memory Against Long Context on LongMemEval. Read on 12 Dec 2026 from a full clone (5,177 files, 34 MB; most are run outputs).
 
 ## How it was read
 - Read in full: README.md, the paper's abstract, introduction (first 38 lines), background, method, results, limitations, conclusion, and the first 38 lines of Next Steps; the first 40 lines of docs/PROVENANCE.md; the first 120 lines of lme-icm/README.md.
@@ -112,10 +112,10 @@ Whether an agent that files each conversation into a folder, using ICM conventio
 
 ## Results as the authors report them
 - Cost: the file memory read about 5,300 tokens per question against about 184,000 for long context (97.1% fewer), and cost 95.2% less per question. Building one memory cost about $2.46, so it paid back after about seven questions (every one of the 39 histories crossed between 5.7 and 8.7). Seven is arithmetic: the benchmark never asks a second question of one memory.
-- Accuracy: long context 34 of 39 (0.872); ICM 29 of 39 (0.744). A McNemar test could not separate them (p = 0.227). The authors say plainly that the point estimate favours long context and call it parity only because the test cannot tell them apart. They describe it as about 13 points of accuracy traded for a 95% cost cut.
+- Accuracy: long context 34 of 39 (0.872); ICM 29 of 39 (0.744). A McNemar test could not separate them (p = 0.227). The authors say plainly that the point estimate favors long context and call it parity only because the test cannot tell them apart. They describe it as about 13 points of accuracy traded for a 95% cost cut.
 - Control: the same agent and tools with no ICM conventions was significantly worse than long context (p = 0.021), but ICM against that unguided agent did not separate (p = 0.125, six discordant questions to one). The authors call the conclusion that the conventions matter "an argument from an asymmetry", not a demonstration. They say about 90 questions would settle it.
 - Reversals: the accuracy ordering flipped twice as the sample grew from 5 to 20 to 39 questions. Cost figures moved under 4%. The authors say the cost result and the accuracy result do not deserve equal confidence.
-- Marginal cost: filing one more conversation rose about 20% over the first twenty or so and then levelled off. It does not get cheaper; it stops growing because the agent reads a routing file and one branch, never the whole memory.
+- Marginal cost: filing one more conversation rose about 20% over the first twenty or so and then leveled off. It does not get cheaper; it stops growing because the agent reads a routing file and one branch, never the whole memory.
 - Portability: a memory built by Claude and read by GPT-5.5 scored the same as that model on full history, at 96% lower query cost (one model pair, one direction, a smaller subset).
 - Where the conventions seemed to matter: questions that need facts assembled across conversations (temporal, knowledge update, multi-session). Samples of 2 to 10 per type, so the authors call it a lead only.
 
@@ -124,7 +124,7 @@ One benchmark, one domain (synthetic English chat). The benchmark is near satura
 
 ## Cautions when citing
 - Do not quote "97% fewer tokens, 95% cheaper" without "on LongMemEval, 39 questions, one model, Sonnet 5, single user, about 115k tokens of history".
-- Do not say ICM is as accurate as long context. Say the test could not tell them apart and the point estimate favoured long context.
+- Do not say ICM is as accurate as long context. Say the test could not tell them apart and the point estimate favored long context.
 - Do not say conventions are proven to matter. The authors do not.
 - The work is by the method's authors, testing their own method.
 
@@ -135,7 +135,7 @@ Source: github.com/RinDig/Content-Agent-Routing-Promptbase. Latest (and only vis
 ## How it was read
 - Read in full: README.md, CLAUDE.md, CONTEXT.md, SYSTEM-ARCHITECTURE.md (lines 1 to 260 of the file), brand-vault/CONTEXT.md and script-lab/CONTEXT.md (first 60 lines each).
 - Not read: the other six workspaces' contents, the topic bank, the products files, the animation studio source (Remotion code, 296 files in total). These hold Jake's own content strategy and video code, not method.
-- No licence file was seen in the listing. I have not checked the licence, so nothing here is copied beyond short quotes.
+- No license file was seen in the listing. I have not checked the license, so nothing here is copied beyond short quotes.
 
 ## Why it matters
 This is the working system the method came from: one person's content operation (brand vault, topic engine, script lab, platform playbook, production rhythm, animation studio) arranged as folders so an agent reads only what a task needs. It predates the paper and the name ICM. Naming here is the older kind: a Layer 0 CLAUDE.md, Layer 1 CONTEXT.md, Layer 2 workspace CONTEXT.md, Layer 3 content files.
@@ -159,7 +159,7 @@ Source: github.com/RinDig/pricing-and-clients. Latest commit seen: 1 Nov 2026 (1
 ## How it was read
 - Read in full: README.md, CLAUDE.md, AGENTS.md, GEMINI.md, CONTEXT.md, _shared/how-to-coach.md, setup/CONTEXT.md, stages 05 and 08 CONTEXT.md, _shared/connectors.md, _shared/decisions/_index.md, the head of _tools/status.py.
 - Not read: the other seven stage contracts, the term cards, research notes, the decision paths, the worked examples, the templates, price.py and count.py. Their content is sales method (largely Alex Hormozi's terms, which the README credits), not folder method.
-- Licence file not seen in the listing; nothing is copied beyond short quotes.
+- License file not seen in the listing; nothing is copied beyond short quotes.
 
 ## What it is
 A worked example of the Pipeline form applied to one person's job: nine numbered stages taking someone from "I built something" to "I am on a call and know what to charge". It is the clearest example Jake has published of how a pipeline folder is meant to run with a person, so most of the value here is in how it is coached and checked, not in the pricing advice.
@@ -180,7 +180,7 @@ A worked example of the Pipeline form applied to one person's job: nine numbered
 
 # Digest: lena-reminders (Jake Van Clief, Session 4 worked example)
 
-Source: github.com/RinDig/lena-reminders. Latest commit seen: 10 Oct 2026 (9 files). Read on 12 Dec 2026 from a full clone. Licence file not seen.
+Source: github.com/RinDig/lena-reminders. Latest commit seen: 10 Oct 2026 (9 files). Read on 12 Dec 2026 from a full clone. License file not seen.
 
 ## How it was read
 - Read in full: 2-map.md, 3-step.md, 4-test.md, the-page.md.

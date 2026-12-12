@@ -17,7 +17,7 @@ The briefing asks your AI to check what it can do before it proposes a structure
 | --- | --- | --- |
 | ChatGPT (OpenAI) | Two settings: saved memories, which are details you asked it to keep, and chat history, which it works out from past chats. A memory summary shows what it holds. You can ask it what it remembers. | Chat-history memories can change over time. Temporary chats neither use nor create memory. Sources can show which past chat, memory or connected app shaped an answer. It can also draw on files in a library and on connected apps such as email. |
 | Gemini (Google) | "Personal context": information you save yourself, plus memory of past chats. Google has been renaming the past-chats feature to "memory". | Memory of past chats needs a personal Google account aged 18 or over and is not offered for work, school or supervised accounts. Temporary chats are available. With permission, Gemini can also use Gmail, Photos and search history. |
-| Copilot (Microsoft) | Memory in the consumer Copilot and in Microsoft 365 Copilot. You can switch personalisation and memory off, and view, edit or delete saved memories. | In a work account, an IT administrator may control the setting. |
+| Copilot (Microsoft) | Memory in the consumer Copilot and in Microsoft 365 Copilot. You can switch personalization and memory off, and view, edit or delete saved memories. | In a work account, an IT administrator may control the setting. |
 | Claude (Anthropic) | Memory made from chats, with a setting to switch it off, and a setting to let it search past chats. Projects can keep their own memory. Connectors let it work in apps such as Google Drive. | This is the AI the kit was written with. |
 
 ## What I did not check

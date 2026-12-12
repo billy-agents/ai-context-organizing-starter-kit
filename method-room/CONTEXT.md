@@ -37,7 +37,7 @@ Purpose: answer "is this structure good practice, and how do I know?" without tr
 
 ## Evidence labels
 
-- **Paper:** the ICM paper, arXiv 2603.16021, version 2, read through a summarising fetch tool and not line by line.
+- **Paper:** the ICM paper, arXiv 2603.16021, version 2, read through a summarizing fetch tool and not line by line.
 - **Repository:** read line by line from a copy of a public repository. See `sources.md`.
 - **Video:** the auto-generated captions of a video, read by me. I did not watch the video. Captions contain errors.
 - **Secondhand:** known only from other people's summaries.

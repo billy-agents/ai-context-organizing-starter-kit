@@ -11,7 +11,7 @@ Each principle says what it is and where it comes from. Evidence labels are expl
 | P5 | References run one way | Stages do not depend on each other in a circle. | Repository |
 | P6 | Say what not to load | Each routing page lists what the AI should leave closed. | Repository |
 | P7 | Human review gates | Each stage writes a file that a person can open and edit before the next stage runs. | Paper, repository |
-| P8 | One workspace for each mental mode | Work that needs different thinking gets its own workspace. | Secondhand (a folder organisation guide by the author, not read) |
+| P8 | One workspace for each mental mode | Work that needs different thinking gets its own workspace. | Secondhand (a folder organization guide by the author, not read) |
 | P9 | Walk test | An AI with no memory opens the top folder, finds its way, acts and reports status using only the files. If it cannot, fix the structure until it can. | Repository |
 | P10 | Restructure with approval | Read every file, sort each by role, show a migration map, wait for approval, move the files, then check the result. | Repository |
 | P11 | Choose the smallest form that carries the job | Forms include pipeline, record library, knowledge bundle, context map and system map. A saved prompt comes before a folder, and a folder before an agent. | Repository |

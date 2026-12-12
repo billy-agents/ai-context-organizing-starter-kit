@@ -1,6 +1,6 @@
 # Limits
 
-Read this before you rely on any claim in these notes or in the sources they summarise.
+Read this before you rely on any claim in these notes or in the sources they summarize.
 
 | Limit | Source | What it means for you |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ Read this before you rely on any claim in these notes or in the sources they sum
 | The older repository assumes a tool that loads the entry file automatically. A chat does not. | Repository | A saved note stands in for the entry file in chat. |
 | There is no built-in versioning. | Claude, from the repositories | Use your cloud folder's version history and an archive folder. |
 | Numbers move between the authors' own tools (token budgets, entry file size and name, folder naming, and the method's own name, which changed from MWP to ICM). | Repository | Do not quote a single figure as a standard. |
-| The one controlled test of the method (the Cost of Remembering paper) used one benchmark, 39 questions, one model and one user's history of about 115,000 tokens, and was run by the method's authors. Its accuracy result could not be told apart from long context, and the point estimate favoured long context. Its cost result was large (about 95 percent cheaper per question). | Repository, paper text | Do not say the method is as accurate as long context, and do not say its conventions are proven to matter. The authors do not. |
+| The one controlled test of the method (the Cost of Remembering paper) used one benchmark, 39 questions, one model and one user's history of about 115,000 tokens, and was run by the method's authors. Its accuracy result could not be told apart from long context, and the point estimate favored long context. Its cost result was large (about 95 percent cheaper per question). | Repository, paper text | Do not say the method is as accurate as long context, and do not say its conventions are proven to matter. The authors do not. |
 | The Cost of Remembering paper is not peer reviewed as far as I can tell. | Repository | Treat its figures as the authors' own. |
 | The speaker's own rules of thumb change between videos. For example, the 60/30/10 split is used for four different things. | Video | Do not quote it as a standard. See `videos/README.md`. |
 | Statements in videos about income, client numbers, cost cuts and adoption by large companies are the speaker's own. | Video | I have not checked them and do not repeat them. |

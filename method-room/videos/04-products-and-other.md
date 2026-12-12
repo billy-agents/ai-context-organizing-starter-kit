@@ -46,7 +46,7 @@ about 10 min. [Watch on YouTube](https://www.youtube.com/watch?v=XIk-Ru85xmA). P
 
 **Covers.** A thesis talk and demo of the same platform. The commercial framing is his.
 
-**Minute by minute.** 0:00 the library picture again; 3:05 sharing and the missing control layer; 6:06 onboarding a new team member; 9:05 larger organisations.
+**Minute by minute.** 0:00 the library picture again; 3:05 sharing and the missing control layer; 6:06 onboarding a new team member; 9:05 larger organizations.
 
 **Worth testing.** A new person asks what is going on in this workspace and gets oriented from the map. Use that as a test of any workspace you share.
 
@@ -180,7 +180,7 @@ about 17 min. [Watch on YouTube](https://www.youtube.com/watch?v=mckpdddy954). P
 
 **Minute by minute.** 0:00 the test; 3:00 when running it yourself wins; 5:44 six questions before choosing.
 
-**Worth testing.** Judge by listening to your real material, because scores cannot hear delivery. Check licences before commercial use.
+**Worth testing.** Judge by listening to your real material, because scores cannot hear delivery. Check licenses before commercial use.
 
 **Left out.** Prices as of 29 September 2026 and hardware costs.
 

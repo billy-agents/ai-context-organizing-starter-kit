@@ -12,7 +12,7 @@ On 12 December 2026 I read the ICM paper, seven of the authors' repositories and
 
 ## What I doubt
 
-1. **That it beats a long prompt.** No controlled comparison exists for a personal workspace. The one test, run by the authors, used one benchmark, 39 questions and one model. Its accuracy could not be told apart from long context, and the point estimate favoured long context. The cost result, about 95 percent cheaper per question, is the stronger finding. [Repository]
+1. **That it beats a long prompt.** No controlled comparison exists for a personal workspace. The one test, run by the authors, used one benchmark, 39 questions and one model. Its accuracy could not be told apart from long context, and the point estimate favored long context. The cost result, about 95 percent cheaper per question, is the stronger finding. [Repository]
 2. **That it fits a personal workspace in a chat.** The practitioner evidence comes from a self-selected group of 52 people, mostly in content production, using a code tool and one model family. I kept the structural parts and treated the stage pipelines as optional. [Paper]
 3. **The speaker's numbers.** The 60/30/10 rule of thumb means four different things in four videos. Token-saving percentages in the videos come with no source, and the paper's own figure holds only for one benchmark. I repeat none of them. [Video, Repository]
 4. **That heavy infrastructure is rarely needed.** For most personal work he says plain files are enough. He also says real-time work, many simultaneous users and work that must reroute without a person need real infrastructure. A different video features two engineers who argue that agent demos do not survive production. The answer probably depends on the job. [Video]

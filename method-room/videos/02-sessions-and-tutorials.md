@@ -8,7 +8,7 @@ Every note is a lesson note in my own wording, based on the auto-generated capti
 
 91 min. [Watch on YouTube](https://www.youtube.com/watch?v=NWyTsKTKka8). Published: 2 August 2026.
 
-**Covers.** A live webinar with slides and a folder demo. It is partly a sales event for his cohort programme. The method content is in the middle.
+**Covers.** A live webinar with slides and a folder demo. It is partly a sales event for his cohort program. The method content is in the middle.
 
 **Minute by minute.** 8:03 the method named and where it comes from; 16:03 failure statistics he quotes; 20:01 five pain points companies pay to solve; 24:04 sorting popular tools by the job they do; 28:07 when swarms of agents are needed; 32:07 the library picture; 40:01 pointing at data instead of copying it; 44:04 augmentation, not automation; 48:02 why folders survive model updates; 52:02 the job to be done; 60:00 questions and pitch.
 
@@ -16,7 +16,7 @@ Every note is a lesson note in my own wording, based on the auto-generated capti
 
 - Ask for one workflow you would hand off tomorrow, in a sentence or two. Then ask why it exists and what its output is for.
 - Sort any tool by its job before you add it: scheduling and triggers, orchestration, context delivery, memory and state, interface, data access.
-- The library picture: a front desk (the interface), a catalogue (the folder that says where things are), request slips (scripts and connectors that fetch data) and one librarian (one model). You can swap the model and keep the context.
+- The library picture: a front desk (the interface), a catalog (the folder that says where things are), request slips (scripts and connectors that fetch data) and one librarian (one model). You can swap the model and keep the context.
 - For data that lives elsewhere, write a file saying where it lives and what to ask about it, instead of copying it.
 - Prune. When a model learns something natively, delete the instruction that used to teach it.
 - Ask why a tool is needed before you build it. The goal is the job, not the better tool.
@@ -81,9 +81,9 @@ Every note is a lesson note in my own wording, based on the auto-generated capti
 
 54 min. [Watch on YouTube](https://www.youtube.com/watch?v=AZ1l-oaD3tk). Published: 29 April 2026.
 
-**Covers.** A live session on how skills and plugins map onto the folder method, three ways to organise several workspaces, and a member's question about scaling.
+**Covers.** A live session on how skills and plugins map onto the folder method, three ways to organize several workspaces, and a member's question about scaling.
 
-**Minute by minute.** 0:00 skills as folder architecture; 8:06 where skills live and prompt injection; 12:00 organising several workspaces; 22:00 context cost; 35:00 solve for one client first.
+**Minute by minute.** 0:00 skills as folder architecture; 8:06 where skills live and prompt injection; 12:00 organizing several workspaces; 22:00 context cost; 35:00 solve for one client first.
 
 **Worth testing.**
 
@@ -108,7 +108,7 @@ Every note is a lesson note in my own wording, based on the auto-generated capti
 - Pick the outcome first and build something for it. The build shows which skills you lack.
 - Sometimes the right answer is manual. Ask whether uploading a file each time would do.
 - Markdown for what the model reads, HTML for what a person looks at. A dashboard in HTML that edits markdown behind it is fine.
-- For large old code, add a short markdown description next to each part, organised by thought.
+- For large old code, add a short markdown description next to each part, organized by thought.
 - Spend time on your own opinion and process. Vendors absorb automations but not your opinion.
 
 **Left out.** Subscriber counts and growth, his fees and training numbers, and statements about a model released in 2026.
@@ -150,11 +150,11 @@ Every note is a lesson note in my own wording, based on the auto-generated capti
 
 **Covers.** A tutorial on a vendor's design feature: importing brand assets, generating a design system, exporting it as a folder and reusing it elsewhere. His view is that the feature is folders and skills.
 
-**Minute by minute.** 0:00 what the feature is; 4:01 importing assets; 12:05 how it read and summarised a repository; 24:02 replacing a generated voice file with his own; 28:00 exporting and reusing; 36:00 where this is heading.
+**Minute by minute.** 0:00 what the feature is; 4:01 importing assets; 12:05 how it read and summarized a repository; 24:02 replacing a generated voice file with his own; 28:00 exporting and reusing; 36:00 where this is heading.
 
 **Worth testing.**
 
-- The better organised your starting material, the easier it is for the AI. Make the first draft exact, then let the tool multiply it.
+- The better organized your starting material, the easier it is for the AI. Make the first draft exact, then let the tool multiply it.
 - Replace a generated voice or opinion file with your own. A generic one reads as salesy.
 - Export the work as a folder you own. Then another tool, or a local model, can read it.
 

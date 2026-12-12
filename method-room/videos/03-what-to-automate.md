@@ -41,7 +41,7 @@ about 13 min. [Watch on YouTube](https://www.youtube.com/watch?v=7Ds2ZJD37KY). P
 
 **Covers.** A scripted, animated pitch. The models are smart enough. What is hard is your version of best, so put your opinion, checks and order of work into plain files.
 
-**Minute by minute.** 0:00 productionise your opinion; 3:00 Engelbart's 1962 idea of a person with tools and methods as one system; 6:00 limits he states; 9:02 written-down taste as a version of you.
+**Minute by minute.** 0:00 productionize your opinion; 3:00 Engelbart's 1962 idea of a person with tools and methods as one system; 6:00 limits he states; 9:02 written-down taste as a version of you.
 
 **Worth testing.**
 

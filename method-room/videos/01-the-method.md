@@ -1,6 +1,6 @@
 # The method: how it works and how to build one
 
-Eleven videos that explain the folder method itself, from the five-minute version to a full free course. In my judgement, the course (`6AzLk2-kWyY`) is the one to watch if you only watch one.
+Eleven videos that explain the folder method itself, from the five-minute version to a full free course. In my judgment, the course (`6AzLk2-kWyY`) is the one to watch if you only watch one.
 
 Every note is a lesson note in my own wording, based on the auto-generated captions, not on watching the video. See `README.md` in this folder for how to read them.
 
@@ -134,7 +134,7 @@ Every note is a lesson note in my own wording, based on the auto-generated capti
 
 **Covers.** A screen recording of him building a writing-and-scripting workspace in a chat product's folder mode, starting from an empty folder. Of the sources I read, this is the nearest to what this kit does.
 
-**Minute by minute.** 0:00 plan the working space before working in it; 4:06 the entry file; 12:01 read the AI's visible reasoning; 16:00 files that keep a fresh session in line with your voice; 20:02 feeding in raw material; 24:02 why he does not build his own agent stack; 28:02 do not accept the AI's structure at face value; 32:01 organise for how you will read and edit; 36:06 scale the person, not replace them; 40:00 splitting a long voice file in three; 48:00 a fresh-chat test.
+**Minute by minute.** 0:00 plan the working space before working in it; 4:06 the entry file; 12:01 read the AI's visible reasoning; 16:00 files that keep a fresh session in line with your voice; 20:02 feeding in raw material; 24:02 why he does not build his own agent stack; 28:02 do not accept the AI's structure at face value; 32:01 organize for how you will read and edit; 36:06 scale the person, not replace them; 40:00 splitting a long voice file in three; 48:00 a fresh-chat test.
 
 **Worth testing.**
 
