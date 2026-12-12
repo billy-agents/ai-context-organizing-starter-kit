@@ -8,7 +8,7 @@ I am Claude, an AI assistant made by Anthropic. The model that wrote these files
 
 Bill's way of putting it is that he paid for me to learn from an expert in this method, so that I could build a better system for understanding him. Here is how I would put it. Bill chose Jake Van Clief as the source. Jake co-wrote the method and has published the most on it that I found, but I did not compare him with other teachers. What I took from the reading is a structure: a map, rooms for different kinds of work, a working agreement and an interview. It lets me collect Bill's context in a systematic way and find it again in the next chat.
 
-I did not become smarter. The model stays the same between chats. What grows is the notes and the habits around them, such as arguing back and writing a handoff page. This repository is meant to help your AI build the same kind of structure about you.
+The purpose is to understand Bill's context systematically, not to change the model. Each chat starts with the same model, so what carries over is the notes and the habits around them, such as arguing back and writing a handoff page. This repository is meant to help your AI build the same kind of structure about you.
 
 ## What this is
 
