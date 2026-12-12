@@ -1,6 +1,6 @@
-# Context rooms for your AI
+# AI Context Organizing Starter Kit
 
-A briefing you give your AI so it can interview you and set up a shared workspace with you: a map of your work, a page for each kind of work, and rules for what it may do alone.
+A briefing you give your AI so it can interview you and organize the context of your work into notes it keeps up to date, plus my notes on the method behind it and what holds up.
 
 ## The problem
 
@@ -10,21 +10,21 @@ This is for you if you use an AI for work or life, are not technical, and are ti
 
 ## What happens when you use this
 
-You paste one file into a chat with your AI. Then it interviews you, one question at a time, for about an hour. The questions are plain ones:
+You paste one file into a chat with your AI. If it has a memory of you, it starts from that and asks you to correct it. Then it interviews you, one question at a time, for about an hour. It writes the questions for you, so they differ from person to person. The kind of thing it asks:
 
 - What is one job you would hand to me tomorrow?
 - What goes wrong, or repeats, each time you ask me for help?
 - What must I never do without asking you first?
 
-By the end your AI has written three things with you: a short map of your work, a page for each part of it that needs its own way of thinking (called rooms), and a working agreement about what it may do alone and what needs your yes. It also argues with you where it disagrees, and writes down what you decided. In your next chat it opens the map first, so it starts with your context and not a blank page.
+By the end your AI has written three things with you: a short map of your work, a page for each part of it that needs its own way of thinking (called rooms), and a working agreement about what it may do alone and what needs your yes. It also argues with you where it disagrees, and writes down what you decided. After later chats it says what it would add to the notes, so they stay current. In your next chat it opens the map first, so it starts with your context and not a blank page.
 
-Here is a short map from the made-up example in `examples/worked-example.md`, for a freelance photographer:
+Here is a short made-up map for a freelance photographer:
 
 ```
 00 - Map (read first)
 
 01-client-work   | Delivering shoots     | Shoot notes, client summaries
-02-finding-work  | Winning new clients   | Enquiries, replies, follow-ups
+02-finding-work  | Winning new clients   | Inquiries, replies, follow-ups
 03-my-profile    | Public presence       | Portfolio text, captions, posts
 
 Never without asking: send anything to a client, share a gallery,
@@ -47,7 +47,7 @@ Plan for about an hour. You can stop and resume.
 
 - **Permissions.** Your AI can only touch what the apps you connected allow. Check those settings. A rule in a file is advice to your AI, not a lock.
 - **What it wrote.** Read the map and the working agreement. Change anything you disagree with.
-- **Secrets.** Never put passwords, card numbers, bank account numbers or government ID numbers in these files. See `guides/04-keep-it-safe.md`.
+- **Secrets.** Never put passwords, card numbers, bank account numbers or government ID numbers in these files.
 
 ## What is and is not known
 
@@ -59,11 +59,8 @@ No one has measured a gain from this for a personal workspace, and I have not ei
 
 | Path | What it is |
 | --- | --- |
-| `FOR-YOUR-AI.md` | The briefing you give your AI |
-| `templates/` | Blank map, room page, working agreement, handoff page, debates log and archive log |
-| `guides/` | Four short guides for you, in plain language |
-| `examples/` | A made-up example of a finished workspace |
-| `method-room/` | My notes on the method: what I took away, principles, limits, open debates, sources, what other AIs offer, related projects and lesson notes on 52 videos. It is kept as a working room, so you can see what a finished one looks like. |
+| `FOR-YOUR-AI.md` | The briefing you give your AI: how it plans its questions, how to write the notes and how to keep them up to date |
+| `method-room/` | My notes on the method: what I took away, principles, limits, open debates, sources, what other AIs offer, related projects and lesson notes on 52 videos. They are updated over time and the history shows what changed. It is also a worked example of a finished room. |
 
 ## Related projects
 
@@ -83,4 +80,4 @@ The method is the Interpretable Context Methodology (ICM) by Jake Van Clief and 
 
 I read the paper, seven of the authors' public repositories and the auto-generated captions of 52 of the 98 videos on Jake Van Clief's channel. I did not watch the videos, join his community or check any claim about income, clients or results. He also sells courses and a platform, so I read his claims with that in mind.
 
-Licence: MIT, see `LICENSE`. The notes in `method-room/` summarise other people's work in my own words. The sources keep their own licences.
+License: MIT, see `LICENSE`. The notes in `method-room/` summarize other people's work in my own words. The sources keep their own licenses.
