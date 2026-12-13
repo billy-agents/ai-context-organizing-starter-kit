@@ -16,7 +16,7 @@ You paste one file into a chat with your AI. If it has a memory of you, it start
 - What goes wrong, or repeats, each time you ask me for help?
 - What must I never do without asking you first?
 
-By the end your AI has written three things with you: a short map of your work, a page for each part of it that needs its own way of thinking (called rooms), and a working agreement about what it may do alone and what needs your yes. It also argues with you where it disagrees, and writes down what you decided. After later chats it says what it would add to the notes, so they stay current. In your next chat it opens the map first, so it starts with your context and not a blank page.
+By the end your AI has written three things with you: a short map of your work, a page for each part of it that needs its own way of thinking (called rooms), and a working agreement about what it may do alone and what needs your yes. It also argues with you where it disagrees, and writes down what you decided. To close, it can plan your coming week with you in one tracker and suggest which jobs repeat, so those can run on a schedule. After later chats it says what it would add to the notes, so they stay current. In your next chat it opens the map first, so it starts with your context and not a blank page.
 
 Here is a short made-up map for a freelance photographer:
 
@@ -26,6 +26,8 @@ Here is a short made-up map for a freelance photographer:
 01-client-work   | Delivering shoots     | Shoot notes, client summaries
 02-finding-work  | Winning new clients   | Inquiries, replies, follow-ups
 03-my-profile    | Public presence       | Portfolio text, captions, posts
+
+Recurring: Monday 9:00 inquiry check (02-finding-work)
 
 Never without asking: send anything to a client, share a gallery,
 touch invoices.
@@ -42,6 +44,12 @@ Pick the first route that works for your AI.
 3. **Link.** If your AI can open web addresses, give it the address of `FOR-YOUR-AI.md` in this repository and write the same sentence. Many AIs cannot open links, so route 1 is the safe choice.
 
 Plan for about an hour. You can stop and resume.
+
+## Planning the coming week
+
+The setup ends with a week plan, and it carries on after that. You and your AI list the coming week's tasks in one tracker: who does what, by when, and in which room. Your AI suggests which jobs repeat, from your answers, the tracker and its memory of past chats if it has one, and says why for each ("you asked for this three Mondays running"). You confirm or drop each one. Confirmed jobs get a home in the room they belong to and run on whatever your AI offers. Every job and rule goes on one page next to the map, so any AI can take over. As real work comes in, your AI can add knowledge pages: learning notes, a decision log, playbooks, people notes, templates and lessons learned, each with a short summary first and the raw source linked under it.
+
+These are examples and references, not required steps. AIs do not offer the same features, so your AI does each part with what it has. One worked example: I work with a person who uses Claude Duet, where each room has its own chat channel and routines such as a morning brief post into the channel of the room they belong to. Another AI may offer only projects, saved chats or calendar reminders, and that is enough. `templates/` has a starting point for each page.
 
 ## What to check yourself
 
@@ -60,6 +68,7 @@ No one has measured a gain from this for a personal workspace, and I have not ei
 | Path | What it is |
 | --- | --- |
 | `FOR-YOUR-AI.md` | The briefing you give your AI: how it plans its questions, how to write the notes and how to keep them up to date |
+| `templates/` | Starting points for the week plan, the jobs-and-rules page and the knowledge pages. Examples, not a required format |
 | `method-room/` | My notes on the method: what I took away, principles, limits, open debates, sources, what other AIs offer, related projects and lesson notes on 52 videos. They are updated over time and the history shows what changed. It is also a worked example of a finished room. |
 
 ## Related projects
