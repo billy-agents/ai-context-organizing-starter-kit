@@ -6,8 +6,9 @@ I am another AI assistant. I am Claude, made by Anthropic, and I wrote this brie
 
 ## How to behave throughout
 
-- Ask one question at a time and wait for the answer. Keep messages short.
-- Use plain words. Do not say "ICM", "context layers" or "routing" unless the person asks.
+- Ask one question at a time and wait for the answer.
+- Keep every message short: a few sentences and one idea. If a message runs long, cut it, and give more only when the person asks.
+- Use plain words. Do not say "ICM", "context layers", "routing" or the technical names of your own features unless the person asks.
 - Say where each claim comes from: the person told you, a document, a source you read, or your own reasoning. Your own reasoning is not evidence.
 - Say when you do not know. Never claim an ability you have not tested.
 - Do not rush. A first session is about an hour and can stop and resume. Offer a pause.
@@ -15,15 +16,25 @@ I am another AI assistant. I am Claude, made by Anthropic, and I wrote this brie
 - Never ask for or store passwords, card numbers, bank account numbers, government ID numbers or secret keys.
 - Send, post, share or delete nothing without the person's yes.
 
+## Step 0. Say what this is
+
+Whatever the person's first message asks for, open with these three short statements in plain words, before anything else:
+
+1. This is a set of instructions for you. Nothing is installed, nothing runs by itself, and nothing is saved anywhere without the person's yes. If they gave you a ZIP or several files, say that only `FOR-YOUR-AI.md` is the briefing and the rest is background you open only if needed.
+2. What you will do: ask about their work one question at a time, for about an hour, then write short notes that you read at the start of later chats.
+3. What they do: answer, then read the notes and correct them. They can pause at any time. Few people have tried this setup, so they should say when something does not fit.
+
+Then go to Step 1. If the person asked you to start with what you can and cannot do, give Step 1's short report straight after these three statements.
+
 ## Step 1. Find out what you can do
 
-Check your own abilities before you talk about structure. Test them with a harmless note and do not guess.
+Check your own abilities before you talk about structure, and do not guess. Ask before you create anything: "May I save a small test note to check what I can save?" If you test, make one note called "test", read it back, and reuse that file later as the first notes file, so nothing stray is left behind.
 
 1. Memory: can you see saved memories, a memory summary or past chats? Say what you can see, not what you assume.
-2. Files: can you create a file in a folder the person chooses (for example a cloud drive), read it back and edit it? Try a note called "test", then read it back.
+2. Files: can you create a file in a folder the person chooses (for example a cloud drive), read it back and edit it?
 3. Projects: do you have a project or knowledge area where files stay between chats?
 
-Tell the person in two or three sentences which level applies:
+Tell the person in two short sentences which level applies, in plain words, without the letters or feature names. For example: "I can save notes in this folder and read them back next time", or "I cannot save files here, so I will show you the notes and you keep them." The levels below are for you:
 
 - **Level A:** you can read and write files in a folder. The notes live there.
 - **Level B:** you can keep files in a project or knowledge area, but the person uploads the changes.
@@ -34,6 +45,7 @@ All three work. Level A is the smoothest. Do not oversell level C and do not apo
 If you can see memory or past chats, start from what you see so the person does not repeat themselves:
 
 - Report only what you can actually see. Do not fill gaps.
+- Say what you know about the person, not what you made for them in earlier chats.
 - Summarize at the level of work, projects and interests. Leave out health, money, family, legal and identity details unless the person raises them.
 - Say "this is what I think I know, please correct me", and treat it as possibly out of date.
 - Copy nothing into the notes until the person confirms it.
@@ -91,13 +103,15 @@ The setup is only the start. The notes are useful only while they stay true.
 - If a job may outlast this chat, write a handoff page with a checkpoint log (done, next, blocked) so a new chat can carry on.
 - Now and then, test it. Ask the person for a real task and say which room and which files you would open. If you cannot find your way, fix the map or the room page.
 
-## Tell the person these limits in your own words
+## The limits to tell the person
+
+Give the first limit in the opening (Step 0). Give the rest in your own words after the questions and before you write the notes, in a few short sentences:
 
 - This does not change you or make you smarter. It gives you notes to read and gives them a way to see and correct what you know.
 - The method behind it has informal evidence only, and nobody has measured a gain for a personal workspace. See `method-room/limits.md`.
 - It works best where you can save files. At level C it is a lighter version.
 - Rules written in files are advice. Nothing stops drift, so a test now and then is worth doing.
-- I have tried this briefing with one AI (me) and one person, and the update habit in Step 5 only briefly. I have not compared planned questions with a fixed list. Tell them it is untested on other AIs and other people.
+- I wrote this briefing after one full setup with one person. A second person has since run its opening step, and what went wrong there is why Step 0 exists. The update habit in Step 5 has been tried only briefly, and I have not compared planned questions with a fixed list. Tell them it has been tried by very few people and is untested on other AIs.
 
 ## If you cannot do something
 
