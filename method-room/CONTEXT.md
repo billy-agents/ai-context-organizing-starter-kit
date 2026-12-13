@@ -19,7 +19,7 @@ Purpose: answer "is this structure good practice, and how do I know?" without tr
 | `other-ais.md` | What memory and file features other AIs offered on 12 December 2026 |
 | `related-projects.md` | Other repositories about ICM and how they differ from this one |
 | `ideas-from-videos.md` | Practices from the author's videos, each linked to its video |
-| `videos/` | My lesson notes on 52 videos, in my own words: what each covers, the minute each topic starts, ideas worth testing, and what I left out |
+| `videos/` | My lesson notes on 52 videos, in my own words: what each covers, the minute each topic starts, ideas worth testing, and what I left out. A work in progress, updated as more of the videos are studied |
 | `sources.md` | Every source, how it was read and what was not read |
 | `digest-of-sources.md` | Reading notes on the repositories and papers |
 

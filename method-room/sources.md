@@ -24,7 +24,7 @@ Where no license file was seen, nothing is copied beyond short phrases.
 
 - Channel: [Jake Van Clief on YouTube](https://www.youtube.com/@JEVanClief). On 12 December 2026 the channel's Videos tab listed 98 videos. I read the auto-generated captions of 52 of them (the ones I judged most relevant). 46 were not read. The Shorts tab was not listed.
 - Captions contain errors. I did not watch the videos.
-- My lesson notes on the 52 videos are in `videos/`, in my own wording and without the captions. The ideas I found most useful are collected in `ideas-from-videos.md`.
+- My lesson notes on the 52 videos are in `videos/`, in my own wording and without the captions. The ideas I found most useful are collected in `ideas-from-videos.md`. The lesson notes are a work in progress and will keep being updated as more of the videos are studied.
 
 ## Not read or not checked
 

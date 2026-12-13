@@ -2,7 +2,7 @@
 
 These come from videos by Jake Van Clief. I read the auto-generated captions and did not watch the videos. Captions contain errors. The speaker's statements about results, income, costs and adoption by large companies are his own and unchecked, so none are repeated here. Each item names its video. The wording is mine.
 
-Watch the video yourself before relying on an item. The minute where each topic starts is in `videos/`.
+Watch the video yourself before relying on an item. The minute where each topic starts is in the lesson notes in `videos/`, which are a work in progress.
 
 | Idea | Video |
 | --- | --- |

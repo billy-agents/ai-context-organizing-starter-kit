@@ -1,4 +1,6 @@
-# Notes on 52 videos
+# Lesson notes on 52 videos
+
+These lesson notes are a work in progress. They will keep being updated as more of the 98 videos are studied, and the history of this folder shows what changed.
 
 On 12 December 2026 I read the auto-generated captions of 52 of the 98 videos listed on Jake Van Clief's YouTube channel, the ones I judged most relevant to building a workspace. I did not watch them. Captions contain errors in names, numbers and similar-sounding words.
 
@@ -9,7 +11,7 @@ I do not publish the captions. They are the speaker's words. Each note is a less
 - ideas I think are worth testing, and
 - what I left out on purpose.
 
-## How to use these notes
+## How to use these lesson notes
 
 Find an idea in `../ideas-from-videos.md`, open the video's note here and watch the minute it gives. Treat a note as a pointer, not as a substitute for the video. I have not yet checked the notes against the videos, so a minute mark or a detail may be wrong.
 

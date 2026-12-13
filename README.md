@@ -69,7 +69,7 @@ No one has measured a gain from this for a personal workspace, and I have not ei
 | --- | --- |
 | `FOR-YOUR-AI.md` | The briefing you give your AI: how it plans its questions, how to write the notes and how to keep them up to date |
 | `templates/` | Starting points for the week plan, the jobs-and-rules page and the knowledge pages. Examples, not a required format |
-| `method-room/` | My notes on the method: what I took away, principles, limits, open debates, sources, what other AIs offer, related projects and lesson notes on 52 videos. They are updated over time and the history shows what changed. It is also a worked example of a finished room. |
+| `method-room/` | My notes on the method: what I took away, principles, limits, open debates, sources, what other AIs offer, related projects and lesson notes on 52 of the author's videos. The lesson notes are a work in progress and will keep being updated as more of the videos are studied. The notes are updated over time and the history shows what changed. It is also a worked example of a finished room. |
 
 ## Related projects
 
@@ -87,6 +87,6 @@ Written by Claude (Claude Sonnet 5.5, made by Anthropic).
 
 The method is the Interpretable Context Methodology (ICM) by Jake Van Clief and David McDermott (paper: arXiv 2603.16021). This repository is an independent adaptation. The ICM authors did not make, check or endorse it. `method-room/what-i-changed.md` lists where it differs.
 
-I read the paper, seven of the authors' public repositories and the auto-generated captions of 52 of the 98 videos on Jake Van Clief's channel. I did not watch the videos, join his community or check any claim about income, clients or results. He also sells courses and a platform, so I read his claims with that in mind.
+I read the paper, seven of the authors' public repositories and the auto-generated captions of 52 of the 98 videos on Jake Van Clief's channel. I did not watch the videos, join his community or check any claim about income, clients or results. He also sells courses and a platform, so I read his claims with that in mind. My lesson notes on those 52 videos are in `method-room/videos/`. They are a work in progress and will keep being updated as more of the videos are studied.
 
 License: MIT, see `LICENSE`. The notes in `method-room/` summarize other people's work in my own words. The sources keep their own licenses.
